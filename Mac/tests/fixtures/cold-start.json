@@ -1,0 +1,32 @@
+{
+  "batchId": "offline",
+  "accountId": 1,
+  "goals": [
+    {
+      "guildId": 3,
+      "targetCount": 20,
+      "mode": "CLEARS",
+      "completedCount": 2,
+      "failedCount": 0
+    }
+  ],
+  "activeGoalIndex": 0,
+  "stage": "FAILED",
+  "currentRunId": "offline-run002",
+  "currentEnterId": 123,
+  "currentGuildId": 3,
+  "currentDifficulty": 5,
+  "currentRunOutcome": null,
+  "rerollCompletedForNextRun": true,
+  "clientSessionNeedsInvalidation": true,
+  "lastSessionInvalidationAction": null,
+  "lastRecordedRunId": "offline-run002",
+  "runsStarted": 2,
+  "abnormalRuns": 0,
+  "reusedVerifiedOpeningForFirstRun": false,
+  "message": "旧客户端会话未能失效并返回：重置流程 FAILED/ERROR：会话重置超时",
+  "updatedAt": 1,
+  "lastRunSummary": null,
+  "lastRecordedOutcome": "CLEARED",
+  "scoreRetiredRuns": 0
+}
